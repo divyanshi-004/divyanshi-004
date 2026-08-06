@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=f778ba&center=true&vCenter=true&width=360&height=44&lines=Software%20Developer" alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
+
 
 ## 👋 About Me  
 I'm a Full Stack Developer specializing in the MERN stack with a strong interest in building scalable, user-focused web applications.  
