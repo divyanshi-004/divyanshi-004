@@ -1,137 +1,146 @@
 
-<!-- INTRO -->
-
-<h1 align="center">Hi, I'm Divyanshi Jain</h1>
+<!-- ================= HEADER ================= -->
 
 <p align="center">
-  <samp>Full-Stack Developer | MERN Stack | Exploring AI Engineering</samp>
+  <a href="https://github.com/divyanshi-004">
+    <img
+      src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=52&fontAlignY=55&height=100&text=Hello!%20I'm%20Divyanshi"
+      alt="Hello! I'm Divyanshi"
+    />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://divyanshi-jain.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/divyanshi-jain-a23003339">LinkedIn</a> ·
-  <a href="mailto:diyaj96278@gmail.com">Email</a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=F778BA&center=true&vCenter=true&width=550&height=35&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+Agentic+AI;Building+Things+That+Matter"
+    alt="Developer roles"
+  />
+</p>
+
+<p align="center">
+  <a href="https://divyanshi-jain.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2ea043?style=flat-square&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/divyanshi-jain-a23003339">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:diyaj96278@gmail.com">
+    <img src="https://img.shields.io/badge/Email-f778ba?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-<!-- ABOUT -->
+<!-- ================= ABOUT ME ================= -->
 
-## About
+##  About Me
 
-I'm a Full-Stack Developer interested in building practical,
-scalable web applications and AI-powered solutions.
+I'm a **Full-Stack Developer** passionate about building scalable,
+responsive, and user-focused applications.
 
-I work primarily with React, TypeScript, Node.js, Express,
-and MongoDB. Through internships and personal projects,
-I've gained hands-on experience developing web applications,
-REST APIs, and intelligent application workflows.
+I work with the **MERN stack, TypeScript, and Python**, with hands-on
+experience across full-stack development, REST APIs, and AI-powered
+applications through internships and projects.
 
-Currently exploring automation, Agentic AI, and modern
-AI application development.
+Currently exploring the intersection of **Software Engineering,
+Automation, and Agentic AI**.
 
----
-
-<!-- TECH STACK -->
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite" />
-</p>
-
-**Backend & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,notion" />
-</p>
+- 🔭 Working on **AjarSakha** — an AI-powered agricultural assistant.
+- 🌱 Exploring **Agentic AI, RAG, and intelligent automation**.
+- 👯 Interested in collaborating on **Open Source & AI projects**.
+- 💡 Interested in backend architecture and practical AI applications.
+- 🎯 Open to **Full-Stack, Frontend, and Software Developer opportunities**.
 
 ---
 
-<!-- CURRENT FOCUS -->
+<!-- ================= TECH STACK ================= -->
 
-## Currently
+## Tech Stack & Tools
 
-- Building: AjarSakha — an AI-powered agricultural assistant.
-- Learning: Automation, Agentic AI, and RAG.
-- Interested in: Full-Stack Development, AI Engineering,
-  and Open Source.
-- Open to: Software Development opportunities and collaborations.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&theme=dark" />
+</p>
+
+<p align="center">
+  <sub>Languages · Frontend · Backend · Databases · Development Tools</sub>
+</p>
 
 ---
 
-<!-- PROJECTS -->
+<!-- ================= PROJECTS ================= -->
 
 ## Featured Projects
 
-### AjarSakha
-AI-powered agricultural assistant designed to help farmers
-identify plants, understand diseases, and access useful guidance.
-
-**Tech:** Python · TypeScript · MongoDB · AI
-
-[Repository](https://github.com/vicharanashala/ajrasakha)
-
-### Hiver
-An intelligent customer-support agent project exploring
-AI-assisted support workflows.
-
-**Tech:** Full-Stack Development · AI
-
-[Repository](https://github.com/divyanshi-004/hiver-amazonhelp-support-agent)
-
-### Tactyqal Cosmic Edition
-A full-stack application featuring a cosmic-themed interface,
-theme switching, and a blog management backend.
-
-**Tech:** React · Node.js · Express · MongoDB
-
-[Repository](https://github.com/divyanshi-004/tactyqal-cosmic-edition) ·
-[Live Demo](https://tactyqal-cosmic-edition.vercel.app/)
-
----
-
-<!-- GITHUB STATS -->
-
-## GitHub Activity
-
 <p align="center">
-  <img
-    height="160"
-    src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=divyanshi-004&show_icons=true&hide_border=true&bg_color=00000000&title_color=2ea043&icon_color=2ea043"
-    alt="GitHub Stats"
-  />
-  <img
-    height="160"
-    src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=divyanshi-004&layout=compact&hide_border=true&bg_color=00000000&title_color=2ea043"
-    alt="Top Languages"
-  />
+  <a href="https://github.com/vicharanashala/ajrasakha">
+    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=vicharanashala&repo=ajrasakha&theme=transparent&hide_border=true&title_color=2ea043" />
+  </a>
+  <a href="https://github.com/divyanshi-004/hiver-amazonhelp-support-agent">
+    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=divyanshi-004&repo=hiver-amazonhelp-support-agent&theme=transparent&hide_border=true&title_color=2ea043" />
+  </a>
 </p>
 
 <p align="center">
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=divyanshi-004&bg_color=00000000&color=2ea043&line=2ea043&point=ffffff&area=true&hide_border=true"
-    alt="Contribution Graph"
-  />
+  <a href="https://github.com/divyanshi-004/tactyqal-cosmic-edition">
+    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=divyanshi-004&repo=tactyqal-cosmic-edition&theme=transparent&hide_border=true&title_color=2ea043" />
+  </a>
 </p>
 
 ---
 
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## GitHub Analytics
+
 <p align="center">
-  <samp>Building, learning, and shipping — one project at a time.</samp>
+  <img
+    height="165"
+    src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=divyanshi-004&show_icons=true&hide_border=true&bg_color=00000000&title_color=2ea043&icon_color=f778ba&text_color=9ca3af"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=divyanshi-004&layout=compact&hide_border=true&bg_color=00000000&title_color=2ea043&text_color=9ca3af&langs_count=6"
+    alt="Most Used Languages"
+  />
+</p>
+
+<!-- ================= CONTRIBUTIONS ================= -->
+
+## Contribution Activity
+
+<p align="center">
+  <img
+    width="96%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=divyanshi-004&bg_color=00000000&color=2ea043&line=2ea043&point=f778ba&area=true&area_color=2ea043&hide_border=true&custom_title=Contribution%20Timeline"
+    alt="Contribution Activity Graph"
+  />
+</p>
+
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:f778ba&height=2&section=footer"
+    width="100%"
+    alt=""
+  />
+</p>
+
+<p align="center">
+  <samp>Building • Learning • Creating</samp>
+  <br />
+  <sub>Thanks for visiting my corner of GitHub.</sub>
 </p>
